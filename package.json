@@ -1,0 +1,1 @@
+{ "name": "grid", "version": "1.0.0", "description": "Spreadsheet formula engine with cell references, ranges, functions and circular reference detection, plus an editable grid page.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8750" }, "license": "MIT" }
