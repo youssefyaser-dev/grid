@@ -1,7 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grid</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grid · formula spreadsheet</title>
 <link rel="stylesheet" href="style.css"></head><body>
-<header><div class="brand"><span>▦</span>Grid</div><div class="r"><select id="ex"></select><button id="theme" aria-label="Toggle theme">◐</button></div></header>
-<div class="bar"><span id="name">A1</span><input id="fx" spellcheck="false" autocomplete="off"><span id="dep" class="dep"></span></div>
+<div class="aurora" aria-hidden="true"></div>
+<div class="shell">
+<header><div class="brand"><span class="logo"></span><div><h1>Grid</h1><p>Formula spreadsheet</p></div></div><div class="r"><select id="ex" aria-label="Sheet"></select><button id="theme" aria-label="Toggle theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button></div></header>
+<div class="bar"><span class="fxl">fx</span><span id="name">A1</span><input id="fx" spellcheck="false" autocomplete="off"><span id="dep" class="dep"></span></div>
 <main><div class="wrap"><table id="t"></table></div></main>
+</div>
 <script type="module" src="app.js"></script></body></html>
